@@ -134,151 +134,143 @@ Delete Lambda, then delete SQS queue. Verified Lambda (0), Queues (0).
 
 **Why:** No unused resources, no surprise cost.
 
-## Screenshots (all 36, in order)
+## Screenshots (all 34, in order)
 
-### 1. Course video: Creating an AWS Lambda Function (Module 3)
+### 1. Create queue: Standard type, name indhu-order-queue
 
-![Screenshot 1](screenshots/01.jpg)
+![Screenshot 1](screenshots/02.jpg)
 
-### 2. Create queue: Standard type, name indhu-order-queue
+### 2. Queue configuration kept default
 
-![Screenshot 2](screenshots/02.jpg)
+![Screenshot 2](screenshots/03.jpg)
 
-### 3. Queue configuration kept default
+### 3. Dead-letter queue / tags default, Create queue
 
-![Screenshot 3](screenshots/03.jpg)
+![Screenshot 3](screenshots/04.jpg)
 
-### 4. Dead-letter queue / tags default, Create queue
+### 4. Queue indhu-order-queue created successfully
 
-![Screenshot 4](screenshots/04.jpg)
+![Screenshot 4](screenshots/05.jpg)
 
-### 5. Queue indhu-order-queue created successfully
+### 5. Lambda console: Event Functions, Create Event Function
 
-![Screenshot 5](screenshots/05.jpg)
+![Screenshot 5](screenshots/06.jpg)
 
-### 6. Lambda console: Event Functions, Create Event Function
+### 6. Create function: Author from scratch
 
-![Screenshot 6](screenshots/06.jpg)
+![Screenshot 6](screenshots/07.jpg)
 
-### 7. Create function: Author from scratch
+### 7. Runtime and settings reviewed
 
-![Screenshot 7](screenshots/07.jpg)
+![Screenshot 7](screenshots/08.jpg)
 
-### 8. Runtime and settings reviewed
+### 8. Function name indhu-process-order, Python selected
 
-![Screenshot 8](screenshots/08.jpg)
+![Screenshot 8](screenshots/09.jpg)
 
-### 9. Function name indhu-process-order, Python selected
+### 9. Additional settings kept default
 
-![Screenshot 9](screenshots/09.jpg)
+![Screenshot 9](screenshots/10.jpg)
 
-### 10. Additional settings kept default
+### 10. Function overview before trigger
 
-![Screenshot 10](screenshots/10.jpg)
+![Screenshot 10](screenshots/12.jpg)
 
-### 11. Function created: getting-started panel dismissed
+### 11. Code editor: sample code opened
 
-![Screenshot 11](screenshots/11.jpg)
+![Screenshot 11](screenshots/13.jpg)
 
-### 12. Function overview before trigger
+### 12. Code replaced with SQS order-processing code
 
-![Screenshot 12](screenshots/12.jpg)
+![Screenshot 12](screenshots/14.jpg)
 
-### 13. Code editor: sample code opened
+### 13. Code deployed successfully
 
-![Screenshot 13](screenshots/13.jpg)
+![Screenshot 13](screenshots/15.jpg)
 
-### 14. Code replaced with SQS order-processing code
+### 14. Function overview: + Add trigger location
 
-![Screenshot 14](screenshots/14.jpg)
+![Screenshot 14](screenshots/16.jpg)
 
-### 15. Code deployed successfully
+### 15. Add trigger: select a source
 
-![Screenshot 15](screenshots/15.jpg)
+![Screenshot 15](screenshots/17.jpg)
 
-### 16. Function overview: + Add trigger location
+### 16. Trigger configuration: SQS queue selected
 
-![Screenshot 16](screenshots/16.jpg)
+![Screenshot 16](screenshots/18.jpg)
 
-### 17. Add trigger: select a source
+### 17. Trigger added: SQS connected to Lambda diagram
 
-![Screenshot 17](screenshots/17.jpg)
+![Screenshot 17](screenshots/19.jpg)
 
-### 18. Trigger configuration: SQS queue selected
+### 18. Configuration > Permissions: execution role checked
 
-![Screenshot 18](screenshots/18.jpg)
+![Screenshot 18](screenshots/20.jpg)
 
-### 19. Trigger added: SQS connected to Lambda diagram
+### 19. Search SQS in AWS Console
 
-![Screenshot 19](screenshots/19.jpg)
+![Screenshot 19](screenshots/21.jpg)
 
-### 20. Configuration > Permissions: execution role checked
+### 20. Queues list: indhu-order-queue
 
-![Screenshot 20](screenshots/20.jpg)
+![Screenshot 20](screenshots/22.jpg)
 
-### 21. Search SQS in AWS Console
+### 21. Send and receive messages page
 
-![Screenshot 21](screenshots/21.jpg)
+![Screenshot 21](screenshots/23.jpg)
 
-### 22. Queues list: indhu-order-queue
+### 22. Message body typed: java book
 
-![Screenshot 22](screenshots/22.jpg)
+![Screenshot 22](screenshots/24.jpg)
 
-### 23. Send and receive messages page
+### 23. Message sent successfully
 
-![Screenshot 23](screenshots/23.jpg)
+![Screenshot 23](screenshots/25.jpg)
 
-### 24. Message body typed: java book
+### 24. Search Lambda to check processing
 
-![Screenshot 24](screenshots/24.jpg)
+![Screenshot 24](screenshots/26.jpg)
 
-### 25. Message sent successfully
+### 25. Event Functions list: indhu-process-order
 
-![Screenshot 25](screenshots/25.jpg)
+![Screenshot 25](screenshots/27.jpg)
 
-### 26. Search Lambda to check processing
+### 26. Function selected in list
 
-![Screenshot 26](screenshots/26.jpg)
+![Screenshot 26](screenshots/28.jpg)
 
-### 27. Event Functions list: indhu-process-order
+### 27. Function overview with SQS trigger, Monitor tab
 
-![Screenshot 27](screenshots/27.jpg)
+![Screenshot 27](screenshots/29.jpg)
 
-### 28. Function selected in list
+### 28. Monitor: View CloudWatch logs
 
-![Screenshot 28](screenshots/28.jpg)
+![Screenshot 28](screenshots/30.jpg)
 
-### 29. Function overview with SQS trigger, Monitor tab
+### 29. CloudWatch log streams for the function
 
-![Screenshot 29](screenshots/29.jpg)
+![Screenshot 29](screenshots/31.jpg)
 
-### 30. Monitor: View CloudWatch logs
+### 30. PROOF: Order received by Indhu Lambda: java book
 
-![Screenshot 30](screenshots/30.jpg)
+![Screenshot 30](screenshots/32.jpg)
 
-### 31. CloudWatch log streams for the function
+### 31. Delete Lambda: Actions > Delete
 
-![Screenshot 31](screenshots/31.jpg)
+![Screenshot 31](screenshots/33.jpg)
 
-### 32. PROOF: Order received by Indhu Lambda: java book
+### 32. Lambda deleted: Event Functions (0)
 
-![Screenshot 32](screenshots/32.jpg)
+![Screenshot 32](screenshots/34.jpg)
 
-### 33. Delete Lambda: Actions > Delete
+### 33. SQS queue ready to delete, messages 0
 
-![Screenshot 33](screenshots/33.jpg)
+![Screenshot 33](screenshots/35.jpg)
 
-### 34. Lambda deleted: Event Functions (0)
+### 34. Queue deleted: Queues (0), cleanup complete
 
-![Screenshot 34](screenshots/34.jpg)
-
-### 35. SQS queue ready to delete, messages 0
-
-![Screenshot 35](screenshots/35.jpg)
-
-### 36. Queue deleted: Queues (0), cleanup complete
-
-![Screenshot 36](screenshots/36.jpg)
+![Screenshot 34](screenshots/36.jpg)
 
 ## Interview Points
 
